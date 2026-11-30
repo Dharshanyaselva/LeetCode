@@ -1,8 +1,8 @@
 class Solution:
-    def singleNumber(self, nums: List[int]) -> int:
-        xor = 0
+    def singleNumber(self, nums: list[int]) -> int:
+        result = 0
+
         for num in nums:
-            xor ^= num
-        
-        return xor
-        
+            result ^= num
+
+        return result
