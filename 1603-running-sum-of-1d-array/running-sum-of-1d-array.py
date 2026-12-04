@@ -1,8 +1,5 @@
 class Solution:
-    def runningSum(self, nums: List[int]) -> List[int]:
-        running_sum = []
-        current_sum = 0
-        for num in nums:
-            current_sum += num
-            running_sum.append(current_sum)
-        return running_sum  
+    def runningSum(self, nums: list[int]) -> list[int]:
+        for i in range(1, len(nums)):
+            nums[i] += nums[i - 1]
+        return nums
